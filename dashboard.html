@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard - Student Search</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+<body>
+    <nav>
+        <h2>SMS Dashboard</h2>
+        <button id="logoutBtn">Logout</button>
+    </nav>
+
+    <div class="main-content">
+        <div class="search-section">
+            <h3>Search Student Details</h3>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Enter Student ID (e.g., 101)">
+                <button id="searchBtn">Search</button>
+            </div>
+        </div>
+
+        <div id="resultsArea" class="hidden">
+            <div class="card">
+                <h3>Student Profile</h3>
+                <div id="student-details"></div>
+            </div>
+
+            <div class="grid-container">
+                <div class="card">
+                    <h4>Department Info</h4>
+                    <div id="dept-details"></div>
+                </div>
+                <div class="card">
+                    <h4>Attendance</h4>
+                    <div id="attendance-details"></div>
+                </div>
+            </div>
+
+            <div class="card full-width">
+                <h4>Courses & Marks</h4>
+                <table id="marks-table">
+                    <thead><tr><th>Course ID</th><th>Course Name</th><th>Marks Obtained</th><th>Grade</th></tr></thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+</body>
+</html>
